@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OAT &amp; EMBER — Small-batch coffee</title>
+  <meta name="description" content="Single-origin coffee roasted in small batches every two hours. Order online for pickup or delivery.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#shop" class="logo">OAT &amp; <span>EMBER</span></a>
+    <nav>
+      <a href="#shop" data-nav="shop">Shop</a>
+      <a href="#about" data-nav="about">Roastery</a>
+      <a href="#cart" data-nav="cart">Cart <span id="cart-count" class="badge"></span></a>
+    </nav>
+  </header>
+  <div class="roast-bar" id="roast-bar"></div>
+  <main id="app"></main>
+  <footer class="site-footer">© OAT &amp; EMBER · Single-origin coffee, roasted to order</footer>
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
